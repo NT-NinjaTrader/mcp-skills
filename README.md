@@ -51,7 +51,7 @@ Add the marketplace first, then install the plugin from it:
 
 Plugins need a paid Claude plan. For Cowork, open the **Cowork** tab before you open **Customize**.
 
-The plugin declares the Demo MCP server. If Claude Desktop doesn't pick the server up, add `https://mcp-demo.tradovateapi.com/mcp` as a custom connector under **Settings > Connectors**.
+The plugin declares both the Demo and the Live MCP servers. If Claude Desktop doesn't pick the server up, add `https://mcp-demo.tradovateapi.com/mcp` as a custom connector under **Settings > Connectors**.
 
 ### Codex
 

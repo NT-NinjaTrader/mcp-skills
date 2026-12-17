@@ -23,7 +23,7 @@ Never write a prefix into a skill file. See [Part 2](#part-2--change-the-skills)
 
 ### One environment per workflow
 
-This beta bundles the Demo (simulation) server only. The endpoint is in [`mcp.json`](mcp.json) and in the three plugin manifests. Demo (simulation) and live are separate servers with separate accounts. Resolve an account once. Then stay on that same server for every later call. A workflow that crosses servers returns an account that does not exist there. See [Connect Your AI Agent](https://docs.ninjatrader.com/mcp/connect).
+This beta bundles two servers: `ninjatrader-demo` (simulation) and `ninjatrader-live` (real money). The endpoints are in [`mcp.json`](mcp.json) and in the three plugin manifests. An order on the live server uses real money. Start on the demo server. Use the live server only when the user asks for a live account. Demo (simulation) and live are separate servers with separate accounts. Resolve an account once. Then stay on that same server for every later call. A workflow that crosses servers returns an account that does not exist there. See [Connect Your AI Agent](https://docs.ninjatrader.com/mcp/connect).
 
 ### Safety
 
